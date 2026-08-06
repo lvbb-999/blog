@@ -3,6 +3,8 @@
 
 # Redefine 主题 Demo
 
+> Migrated to https://github.com/evannotfound/hexo-theme-redefine as a monorepo
+
 欢迎查看 `_config.redefine.yml` 配置进行参考。
 
 主题项目地址：https://github.com/EvanNotFound/hexo-theme-redefine
