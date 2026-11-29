@@ -341,27 +341,22 @@ articles:
 
 # COMMENT >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> start
 comment:
-  # True or false
   enable: true
-
-  # Comment system. Available values: waline, giscus, twikoo, artalk
   system: giscus
-
-  # System configuration
   config:
-    # Giscus. Refer to https://giscus.app
     giscus:
       repo: lvbb-999/blog
-      repoId: R_kgDOV_1I4g
+      repo_id: R_kgDOV_1I4g
       category: Announcements
-      categoryId: DIC_kwDOV_1I4s4DMN81
+      category_id: DIC_kwDOV_1I4s4DMN81
       mapping: pathname
       strict: 0
-      reactionsEnabled: 1
-      emitMetadata: 0
-      inputPosition: bottom
-      theme: preferred_color_scheme
+      reactions_enabled: 1
+      emit_metadata: 0
       lang: zh-CN
+      input_position: bottom
+      loading: lazy
+
 
 # COMMENT <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
