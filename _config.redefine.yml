@@ -10,13 +10,13 @@
 # BASIC INFORMATION >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> start
 info:
   # Site title
-  title: Theme Redefine
+  title: 王晨BLOG
   # Site subtitle
-  subtitle: Redefine Your Hexo Journey.
+  subtitle: 技术笔记 / AI 创作 / 部署实践
   # Author name
-  author: The Redefine Team
+  author: 王晨
   # Site URL
-  url: https://redefine.ohevan.com
+  url: https://blog.wangchen.de5.net
 # BASIC INFORMATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
@@ -27,7 +27,7 @@ defaults:
   # Site logo
   logo: /images/redefine-favicon.svg
   # Site avatar
-  avatar: /images/avatar.png
+  avatar: themes/landscape/source/css/images/touxiang.jpg
 # IMAGE CONFIGURATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
@@ -233,22 +233,22 @@ home:
     first_item: menu # First item in sidebar. menu, info
     announcement: Redefine your writing. # Announcement text
     links:
-      Archives: 
+      归档: 
         path: /archives 
         icon: fa-regular fa-archive # can be empty
-      Tags: 
+      标签: 
         path: /tags 
         icon: fa-regular fa-tags # can be empty
-      Categories: 
+      分类: 
         path: /categories 
         icon: fa-regular fa-folder # can be empty
-      Shuoshuo:
+      说说:
         path: /essays
         icon: fa-regular fa-comment-dots
-      Photos:
+      相册:
         path: /masonry
         icon: fa-regular fa-images
-      Bookmarks:
+      书签:
         path: /bookmarks
         icon: fa-regular fa-bookmark
       # ...... # you can add more
