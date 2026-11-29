@@ -3,13 +3,13 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Theme Redefine
-subtitle: Redefine Theme Demo Site
-description: This is Hexo Theme Redefine official demo site. You can see the theme in action here. 
-keywords: "Hexo, Theme, Redefine, Demo, Site, hexo-theme-redefine, hexo-theme, simple, pure"
-author: EvanNotFound
-language: en
-timezone:
+title: 王晨BLOG
+subtitle: 技术笔记 / AI 创作 / 部署实践
+description: 写点代码，调点 AI，分享我的折腾日常。
+keywords: "技术笔记, AI创作, 部署实践, Docker, 个人博客"
+author: 王晨
+language: zh-CN
+timezone: Asia/Shanghai
 
 # URL
 ## If your site is put in a subdirectory, set url as 'http://yoursite.com/child' and root as '/child/'
