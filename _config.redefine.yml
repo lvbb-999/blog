@@ -27,7 +27,7 @@ defaults:
   # Site logo
   logo: /images/redefine-favicon.svg
   # Site avatar
-  avatar: themes/landscape/source/css/images/touxiang.jpg
+  avatar: /images/touxiang.jpg
 # IMAGE CONFIGURATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
