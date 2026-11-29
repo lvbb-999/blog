@@ -355,13 +355,13 @@ comment:
       repoId: R_kgDOV_1I4g
       category: Announcements
       categoryId: DIC_kwDOV_1I4s4DMN81
-      mapping: pathname # pathname, url, title, og:title
-      reactionsEnabled: 1 # 1 or 0
-      emitMetadata: 0 # 1 or 0
-      inputPosition: bottom # top or bottom
+      mapping: pathname
+      strict: 0
+      reactionsEnabled: 1
+      emitMetadata: 0
+      inputPosition: bottom
+      theme: preferred_color_scheme
       lang: zh-CN
-
-
 # COMMENT <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
