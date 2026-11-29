@@ -349,7 +349,7 @@ comment:
 
   # System configuration
   config:
-    # Giscus. Refer to https://giscus.app/
+    # Giscus. Refer to https://giscus.app
     giscus:
       repo: lvbb-999/blog
       repoId: R_kgDOV_1I4g
@@ -362,6 +362,7 @@ comment:
       inputPosition: bottom
       theme: preferred_color_scheme
       lang: zh-CN
+
 # COMMENT <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
